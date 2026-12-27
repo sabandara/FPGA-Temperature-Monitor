@@ -357,30 +357,6 @@ ILA is instantiated in `DIE_Temp_Read_TOP.v` to observe the DRP handshake and ca
 | `seven_segment_encoding.v` | Decodes a 4-bit digit code into seven segment outputs |
 | `DIE_Temp_Read_TOP.v` | Top-level module connecting the XADC, DRP capture, temperature conversion, display, LEDs, and ILA |
 
-## Suggested GitHub repository structure
-
-```text
-FPGA-Temperature-Monitor/
-├── README.md
-├── rtl/
-│   ├── XADC_Read.v
-│   ├── DRP_Timing.v
-│   ├── Binary_To_Celsius.v
-│   ├── bin_to_dec.v
-│   ├── Segment_selection.v
-│   ├── seven_segment_encoding.v
-│   └── DIE_Temp_Read_TOP.v
-├── constraints/
-│   └── Basys3.xdc
-├── docs/
-│   └── REGISTOR_ACTIVATION.pdf
-└── images/
-    ├── xadc_dashboard.png
-    └── ila_capture.png
-```
-
-The filenames in the suggested structure are simplified. Rename or retain the current filenames consistently when adding the files to GitHub.
-
 ## Implementation summary
 
 The project integrates XADC configuration, DRP-based temperature acquisition, fixed-point Celsius conversion, BCD digit conversion, and multiplexed seven-segment display control. Vivado Hardware Manager provides JTAG-based temperature monitoring, while ILA supports observation of the FPGA's DRP interface.
