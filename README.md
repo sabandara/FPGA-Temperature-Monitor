@@ -208,9 +208,9 @@ The lower four bits are not used in the 12-bit ADC conversion value.
 
 The temperature equation is:
 
-\[
+$$
 T(^{\circ}C)=\frac{ADC\times503.975}{4096}-273.15
-\]
+$$
 
 The current RTL uses these constants:
 
