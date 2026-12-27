@@ -349,13 +349,13 @@ ILA is instantiated in `DIE_Temp_Read_TOP.v` to observe the DRP handshake and ca
 
 | File | Responsibility |
 |---|---|
-| `XADC_Read(10).v` | XADC primitive instantiation and initialization-register configuration |
-| `DRP_Timing(20261227-230147).v` | Captures the DRP output bus when `DRDY` is asserted |
+| `XADC_Read.v` | XADC primitive instantiation and initialization-register configuration |
+| `DRP_Timing.v` | Captures the DRP output bus when `DRDY` is asserted |
 | `Binary_To_Celsius.v` | Converts the 12-bit ADC measurement into signed fixed-point Celsius |
 | `bin_to_dec.v` | Converts signed integer or unsigned fractional binary input into BCD digits |
 | `Segment_selection.v` | Captures display digits, selects the active anode, and controls the decimal point |
 | `seven_segment_encoding.v` | Decodes a 4-bit digit code into seven segment outputs |
-| `DIE_Temp_Read_TOP(10).v` | Top-level module connecting the XADC, DRP capture, temperature conversion, display, LEDs, and ILA |
+| `DIE_Temp_Read_TOP.v` | Top-level module connecting the XADC, DRP capture, temperature conversion, display, LEDs, and ILA |
 
 ## Suggested GitHub repository structure
 
