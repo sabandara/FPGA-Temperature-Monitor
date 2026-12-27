@@ -369,7 +369,7 @@ ILA is instantiated in `DIE_Temp_Read_TOP.v` to observe the DRP handshake and ca
 
 ### Basys 3 Temperature Display
 
-![Basys 3 Temperature Display](images/basys3_temperature_display.png)
+![Basys 3 Temperature Display](images/Digilent_Basys_3.jpeg)
 
 ## Implementation summary
 
