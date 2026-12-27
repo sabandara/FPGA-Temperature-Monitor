@@ -100,14 +100,14 @@ The `CD[7:0]` field is set to 8:
 
 In continuous sampling mode, the XADC requires 26 ADCCLK cycles to acquire and perform a conversion. The nominal conversion interval is therefore:
 
-\[
+$$
 T_{conversion}=26\times80\text{ ns}=2.08\ \mu s
-\]
+$$
 
-\[
+$$
 f_{conversion}\approx\frac{1}{2.08\ \mu s}
 \approx480.77\text{ kSPS}
-\]
+$$
 
 This is the nominal conversion rate for the conversion sequence; it is not the display update rate. The temperature display data is captured separately at 1 Hz. The configured 16-sample averaging also affects when an averaged channel result becomes available.
 
@@ -221,15 +221,15 @@ reg [27:0] SUBSTRACTION_FACTOR   = 28'd17901158; // U12.16
 
 The multiplication factor is an integer approximation of:
 
-\[
+$$
 \frac{503.975}{4096}\times2^{16}
-\]
+$$
 
 The subtraction constant represents 273.15 in U12.16:
 
-\[
+$$
 273.15\times2^{16}=17,901,158.4
-\]
+$$
 
 The implemented integer constant is `17,901,158`.
 
